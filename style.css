@@ -1,0 +1,402 @@
+* DESAIN DASAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0f1117;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* WARNA TEKS */
+
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+p {
+    color: #a1a1aa;
+}
+
+/* WARNA AKSEN */
+
+:root {
+    --background: #0f1117;
+    --card: #191d27;
+    --accent: #647caa;
+    --text: #ffffff;
+    --secondary: #a1a1aa;
+}
+/* NAVBAR */
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    background: #0f1117;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #647caa;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #a1a1aa;
+    text-decoration: none;
+    font-size: 14px;
+}
+/* HOME */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 50px 10%;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.home-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #647caa;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.intro {
+    color: #647caa;
+    letter-spacing: 4px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.home-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.home-content h3 {
+    color: #647caa;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #647caa;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+  margin-right: 12px;
+}
+
+.btn:hover {
+    background: #465d85;
+}
+.btn-cv {
+    margin-left: 40px !important;
+}
+/* ABOUT ME */
+
+#about {
+    padding: 100px 10%;
+    background: #141720;
+}
+
+.about-content {
+    max-width: 750px;
+}
+
+.about-content h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-info {
+    margin-top: 30px;
+    padding: 25px;
+    background: #191d27;
+    border-radius: 10px;
+}
+
+.about-info strong {
+    color: #647caa;
+}
+/* SKILLS */
+
+#skills {
+    padding: 100px 10%;
+    background: #0f1117;
+}
+
+.skills-content h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.skills-desc {
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: #191d27;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #292f3d;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #647caa;
+}
+
+.skill-card h3 {
+    color: #647caa;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    line-height: 1.6;
+}
+/* PROJECTS */
+
+#projects {
+    padding: 100px 10%;
+    background: #141720;
+}
+
+.projects-content h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.projects-desc {
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: #191d27;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #292f3d;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #647caa;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.project-card p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.project-card strong {
+    color: #AFC8E8;
+}
+
+.project-card span {
+    color: #849bc4;
+    font-size: 13px;
+}
+/* FOTO PROFIL */
+
+.home-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #647caa;
+}
+.about-content,
+.skills-content,
+.projects-content,
+.detail-content,
+.experience-content,
+.education-content,
+.contact-content {
+    animation: fadeUp 1s ease;
+}
+.contact-card a {
+    color: #8DBBFF;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.contact-card a:hover {
+    color: #B8D5FF;
+}
+.contact-form {
+    margin-top: 30px;
+    padding: 25px;
+    background: #191d27;
+    border: 1px solid #292f3d;
+    border-radius: 10px;
+}
+
+.contact-form h3 {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    background: #0f1117;
+    border: 1px solid #292f3d;
+    border-radius: 5px;
+    color: white;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 12px 25px;
+    background: #647caa;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.footer-nav a {
+    color: #AFC8E8;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-nav a:hover {
+    color: #ffffff;
+}
+.cv-hint {
+    color: #B8B8C0;
+    font-size: 12px;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+/* MENU NAVBAR HP */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    nav {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 180px;
+        background: #222;
+        padding: 15px;
+        border-radius: 8px;
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+/* FOTO PROFIL ABOUT */
+.about-image {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.about-image img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #8eb8e8;
+}
